@@ -149,5 +149,9 @@ Hello=" 257"
 
 ![[Pasted image 20261224194723.png]]
 
+![[Pasted image 20261224194944.png]]
+
+![[Pasted image 20261224195010.png]]
+
 
 
