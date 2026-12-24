@@ -250,7 +250,7 @@
 
 ![[Pasted image 20261216150212.png]]
 
-الSElinux  ده حاجة لل security بقى فيه layer تانيه جوه ال read -write -execute 
+الSElinux  ده حاجة لل security بقى فيه layer تانيه فوق ال read -write -execute 
 
 
 ![[Pasted image 20261216150707.png]]

@@ -13,12 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Lectures/0-Intro & Road map in Linux.md",
+                "file": "Lectures/3-Environment Variable.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "0-Intro & Road map in Linux"
+              "title": "3-Environment Variable"
             }
           }
         ]
@@ -190,18 +193,20 @@
   },
   "active": "7a2bacd95648162c",
   "lastOpenFiles": [
+    "Attachments/Pasted image 20261224194723.png",
+    "Attachments/Pasted image 20261224194714.png",
+    "Attachments/Pasted image 20261224194634.png",
+    "Attachments/Pasted image 20261224194614.png",
+    "Attachments/Pasted image 20261224194534.png",
+    "Attachments/Pasted image 20261224193851.png",
+    "Attachments/Pasted image 20261224193606.png",
+    "Attachments/Pasted image 20261224193555.png",
+    "Attachments/Pasted image 20261224193543.png",
+    "Attachments/Pasted image 20261224193204.png",
+    "Attachments/Pasted image 20261224193036.png",
     "Lectures/2-Terminal & shell.md",
-    "Attachments/Pasted image 20261216161903.png",
-    "Attachments/Pasted image 20261216161806.png",
-    "Attachments/Pasted image 20261216161722.png",
-    "Attachments/Pasted image 20261216161606.png",
-    "Attachments/Pasted image 20261216161548.png",
-    "Attachments/Pasted image 20261216161430.png",
-    "Attachments/Pasted image 20261216161341.png",
-    "Attachments/Pasted image 20261216161313.png",
-    "Attachments/Pasted image 20261216161227.png",
-    "Attachments/Pasted image 20261216161154.png",
     "Lectures/1-Operating System & Root file system.md",
+    "Lectures/3-Environment Variable.md",
     "Lectures/0-Intro & Road map in Linux.md"
   ]
 }
