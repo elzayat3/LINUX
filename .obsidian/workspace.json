@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Lectures/3-Environment Variable.md",
+                "file": "Lectures/4-Environment variables part 2.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "3-Environment Variable"
+              "title": "4-Environment variables part 2"
             }
           }
         ]
@@ -188,25 +188,27 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "vault-plugin-sync:Sync plugins to other vaults": false
     }
   },
   "active": "7a2bacd95648162c",
   "lastOpenFiles": [
-    "Attachments/Pasted image 20261224195010.png",
-    "Attachments/Pasted image 20261224194944.png",
-    "Attachments/Pasted image 20261224194723.png",
-    "Attachments/Pasted image 20261224194714.png",
-    "Attachments/Pasted image 20261224194634.png",
-    "Attachments/Pasted image 20261224194614.png",
-    "Attachments/Pasted image 20261224194534.png",
-    "Attachments/Pasted image 20261224193851.png",
-    "Attachments/Pasted image 20261224193606.png",
-    "Attachments/Pasted image 20261224193555.png",
-    "Attachments/Pasted image 20261224193543.png",
+    "Attachments/Pasted image 20261226135113.png",
+    "Attachments/Pasted image 20261226135015.png",
+    "Attachments/Pasted image 20261226134938.png",
+    "Attachments/Pasted image 20261226134803.png",
+    "Attachments/Pasted image 20261226134650.png",
+    "Attachments/Pasted image 20261226134256.png",
+    "Attachments/Pasted image 20261226134250.png",
+    "Attachments/Pasted image 20261226134152.png",
+    "Attachments/Pasted image 20261226134123.png",
+    "Attachments/Pasted image 20261226133644.png",
+    "Attachments/Pasted image 20261226133611.png",
+    "Lectures/4-Environment variables part 2.md",
+    "Lectures/3-Environment Variable.md",
     "Lectures/2-Terminal & shell.md",
     "Lectures/1-Operating System & Root file system.md",
-    "Lectures/3-Environment Variable.md",
     "Lectures/0-Intro & Road map in Linux.md"
   ]
 }

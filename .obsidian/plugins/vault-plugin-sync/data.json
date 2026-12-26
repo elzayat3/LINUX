@@ -1,0 +1,20 @@
+{
+  "sourceVaultPath": null,
+  "targetVaultPaths": [
+    "/home/elzayat/Desktop/ITI/DAS (Eng.Anas Khamees)/Data-Structure-and-Algorithms",
+    "/home/elzayat/Desktop/ITI/C++ (Eng.Fady Khalil)/C-plus-plus",
+    "/home/elzayat/Desktop/ITI/Embedded_AI(Eng_AbdelFatah)/Embedded-AI",
+    "/home/elzayat/Desktop/ITI/Embedded C (Eng.Anas Khmees)/Embedded-C",
+    "/home/elzayat/Desktop/ITI/Python Programming Basics Eng Hussam Mostafa maharatech/Python-Programming-Basics",
+    "/home/elzayat/Desktop/ITI/STM32(Eng.Ahmed Kishk)/STM32F401CC-Based-On-ARM",
+    "/home/elzayat/Desktop/ITI/QT_Eng_Anas/QT"
+  ],
+  "exclude": [
+    "vault-plugin-sync"
+  ],
+  "syncData": false,
+  "mirrorDeletes": false,
+  "skipConfirm": false,
+  "syncOnStartup": false,
+  "language": "auto"
+}
